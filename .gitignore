@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- RDP Checker Bot ---
+.env
+*.db
+*.sqlite
+*.sqlite3
+bot_db.sqlite
+*.log
+__pycache__/
+.venv/
+venv/
